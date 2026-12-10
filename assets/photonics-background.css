@@ -1,0 +1,78 @@
+html[data-liquid-review="mist"][data-review-page] body {
+  background-color: var(--photonics-paper, #fff);
+  background-image: var(--photonics-desktop, none);
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% 920px;
+}
+
+[data-review-page="home"] {
+  --photonics-desktop: url('./photonics-background/home-desktop.webp');
+  --photonics-mobile: url('./photonics-background/home-mobile.webp');
+}
+[data-review-page="product"] {
+  --photonics-paper: #fdfcf9;
+  --photonics-desktop: url('./photonics-background/product-desktop.webp');
+  --photonics-mobile: url('./photonics-background/product-mobile.webp');
+}
+[data-review-page="showcase"] {
+  --photonics-paper: #f9fbfd;
+  --photonics-desktop: url('./photonics-background/showcase-desktop.webp');
+  --photonics-mobile: url('./photonics-background/showcase-mobile.webp');
+}
+[data-review-page="quickstart"] {
+  --photonics-paper: #fafbfa;
+  --photonics-desktop: url('./photonics-background/quickstart-desktop.webp');
+  --photonics-mobile: url('./photonics-background/quickstart-mobile.webp');
+}
+[data-review-page="splitter"] {
+  --photonics-paper: #fbfcfc;
+  --photonics-desktop: url('./photonics-background/splitter-desktop.webp');
+  --photonics-mobile: url('./photonics-background/splitter-mobile.webp');
+}
+[data-review-page="design-revisions"] {
+  --photonics-paper: #fdfbfa;
+  --photonics-desktop: url('./photonics-background/design-revisions-desktop.webp');
+  --photonics-mobile: url('./photonics-background/design-revisions-mobile.webp');
+}
+[data-review-page="microring"] {
+  --photonics-paper: #fafcfd;
+  --photonics-desktop: url('./photonics-background/microring-desktop.webp');
+  --photonics-mobile: url('./photonics-background/microring-mobile.webp');
+}
+[data-review-page="not-found"] {
+  --photonics-paper: #fcfdfd;
+  --photonics-desktop: url('./photonics-background/not-found-desktop.webp');
+  --photonics-mobile: url('./photonics-background/not-found-mobile.webp');
+}
+[data-review-page="workbench-preview"] {
+  --photonics-paper: #fbfcfa;
+  --photonics-desktop: url('./photonics-background/workbench-preview-desktop.webp');
+  --photonics-mobile: url('./photonics-background/workbench-preview-mobile.webp');
+}
+
+/* Crop at narrower desktop widths so the margins remain clear of content. */
+@media (min-width: 801px) and (max-width: 1160px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-size: 1260px 760px;
+  }
+}
+@media (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-image: var(--photonics-mobile, none);
+    background-position: right top;
+    background-size: 390px 870px;
+  }
+}
+/* The taller intermediate homepage can still show its particle artwork at 600px. */
+@media (min-width: 481px) and (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-position: right -135px top;
+  }
+}
+@media (forced-colors: active) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-color: Canvas;
+    background-image: none;
+  }
+}
