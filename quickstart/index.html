@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-liquid-review="mist" data-review-page="quickstart">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="application-name" content="LUMOROS">
+    <meta name="description" content="Read a splitter example, follow a design task and identify blocked runs, missing exports and earlier GDS revisions.">
+    <title>Quick start · LUMOROS</title>
+    <link rel="icon" href="/lumoros-ui-preview/assets/lumoros-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/lumoros-ui-preview/assets/site.css">
+  <link rel="stylesheet" href="/lumoros-ui-preview/assets/site-navigation.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-review.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/scroll-reveal.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-theme.css">
+</head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    
+    <header class="masthead" data-glass-header><div class="header-surface" aria-hidden="true"></div><div class="frame header-inner"><a class="brand" href="/lumoros-ui-preview/home/" aria-label="LUMOROS home"><img src="/lumoros-ui-preview/assets/lumoros-logo.svg" alt="" width="148" height="38"></a><div class="header-actions" data-enhanced-controls hidden><button data-lg-decorate type="button" class="language-button" data-language-toggle aria-label="Switch to Chinese"><span lang="en">EN</span><span class="language-separator" aria-hidden="true">/</span><span lang="zh-Hans">中</span></button><button data-lg-decorate type="button" class="menu-toggle" aria-label="Open navigation" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div><noscript><details class="no-script-menu"><summary>Menu</summary><nav aria-label="Main navigation"><a href="/lumoros-ui-preview/product/">Product</a>
+<a href="/lumoros-ui-preview/home/#workflow">Workflow</a>
+<a href="/lumoros-ui-preview/showcase/">Showcase</a>
+<a href="/lumoros-ui-preview/examples/1x8-splitter/">Case study</a>
+<a href="/lumoros-ui-preview/quickstart/" aria-current="page">Quick start</a></nav></details></noscript></div></header>
+    <main id="main" class="frame" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/lumoros-ui-preview/home/">Home</a><span aria-hidden="true">/</span><span>Quick start</span></nav>
+<header class="page-intro">
+  <h1>Quick start</h1>
+  <p data-review-reveal>Use the recorded example to read a layout. With workbench access, you can also submit your own design, inspect its results and ask for a change.</p>
+  <nav class="guide-links" aria-label="Quick start sections"><a href="#request-templates">Request templates</a><a href="#first-questions">Getting started</a><a href="#run-questions">Task troubleshooting</a><a href="#file-questions">Files and GDS</a></nav>
+</header>
+<ol class="guide">
+  <li><div><h2 data-review-reveal>Open a project</h2><p data-review-reveal>Open the workbench and choose a project from the project menu. Open an existing conversation or start a new one.</p><span data-lg-button data-lg-material="tinted" data-lg-size="lg"><a class="button" href="/lumoros-ui-preview/workbench-preview/">Get Started</a></span></div></li>
+  <li><div><h2 data-review-reveal>Describe the circuit</h2><p data-review-reveal>State the number of input and output ports, your process design kit (PDK) and any placement or routing constraints. You can write in English or Chinese.</p>
+    <a class="text-link" href="#request-templates">Choose a request template <span aria-hidden="true">↓</span></a></div></li>
+  <li><div><h2 data-review-reveal>Inspect the run and files</h2><p data-review-reveal>Follow the execution in the conversation. Open a file in the reading pane, or choose Open layout and evidence from the result card to inspect the layout, read the checks and download the GDS for that version.</p><a class="text-link" href="#run-questions">Find help with a run or file <span aria-hidden="true">↓</span></a></div></li>
+  <li><div><h2 data-review-reveal>Ask for a change</h2><p data-review-reveal>Name what should change and what should stay in the same conversation. For supported layout edits, start from an annotation and review the impact before generating a candidate.</p></div></li>
+</ol>
+<section data-review-reveal-group class="request-templates section-rule" id="request-templates" aria-labelledby="templates-title">
+  <h2 data-review-reveal id="templates-title">Start with a request.</h2>
+  <p data-review-reveal class="section-intro">Replace the bracketed fields, then paste into the workbench. Copying a template does not send it.</p>
+  <section data-review-reveal-group class="request-template" data-request-template aria-labelledby="capabilities-title">
+    <header><h3 data-review-reveal id="capabilities-title">Explore capabilities and PDKs</h3><button data-lg-decorate data-lg-action-copy type="button" data-copy-request hidden aria-describedby="capabilities-status">Copy request</button></header>
+    <pre id="capabilities-request" tabindex="0" aria-label="Capabilities request">I want to work on [circuit type]. Which PDKs, components and design tools are available in this project? Explain the supported checks and any missing requirements. Please only inspect and explain; do not start a design or simulation yet.</pre>
+    <p data-review-reveal class="copy-feedback" id="capabilities-status" role="status" aria-live="polite"></p>
+  </section>
+  <section data-review-reveal-group class="request-template" data-request-template aria-labelledby="design-title">
+    <header><h3 data-review-reveal id="design-title">Describe a basic design</h3><button data-lg-decorate data-lg-action-copy type="button" data-copy-request hidden aria-describedby="design-status">Copy request</button></header>
+    <pre id="design-request" tabindex="0" aria-label="Basic design request">Design a one-input, two-output optical splitter using [PDK name]. Keep the layout within [width × height in µm]. Route the connections, check the physical layout and export the GDS if the checks pass. Report the design revision and any unresolved issues. Ask me before using an unsupported or experimental model.</pre>
+    <p data-review-reveal class="copy-feedback" id="design-status" role="status" aria-live="polite"></p>
+  </section>
+  <section data-review-reveal-group class="request-template" data-request-template aria-labelledby="revision-title">
+    <header><h3 data-review-reveal id="revision-title">Revise in the same conversation</h3><button data-lg-decorate data-lg-action-copy type="button" data-copy-request hidden aria-describedby="revision-status">Copy request</button></header>
+    <pre id="revision-request" tabindex="0" aria-label="Revision request">For the current design, change [component, port or constraint] to [new requirement]. Keep [requirements that must stay] unchanged. Check the revised layout and export a new GDS if the checks pass. Tell me which files belong to this revision and whether any files were reused.</pre>
+    <p data-review-reveal class="copy-feedback" id="revision-status" role="status" aria-live="polite"></p>
+  </section>
+</section>
+<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="first-questions" aria-labelledby="first-questions-title">
+<h2 data-review-reveal id="first-questions-title">Getting started</h2>
+<h3 data-review-reveal id="workbench-access">How do I open the workbench?</h3>
+  <p data-review-reveal>Choose <strong>Get Started</strong> to view the workbench connection status. The workbench will be connected after the website design is approved.</p>
+  <h3 data-review-reveal id="language">Can I write in Chinese?</h3>
+  <p data-review-reveal>Yes. Write your request in English or Chinese. Use the language button in the website header to change the interface language.</p>
+  <h3 data-review-reveal id="read-only-project">Why can’t I type in this project?</h3><p data-review-reveal>A read-only example is for inspection. Open a project where you have edit access to submit a request. If your own project remains read-only, ask its owner whether execution is enabled.</p>
+</section>
+<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="run-questions" aria-labelledby="run-questions-title"><h2 data-review-reveal id="run-questions-title">Task troubleshooting</h2>
+<h3 data-review-reveal id="blocked-run">Why did my task stop?</h3>
+  <p data-review-reveal>Read the status on the task card. Choose <strong>Locate failed step</strong> when available to open the linked tool error. If the card says no failed tool is linked, or the step could not be verified, the workbench has no confirmed tool error for this task.</p>
+  <p data-review-reveal>Use <strong>Copy diagnostic summary</strong> to share the confirmed error and task reference with your project maintainer. Reading an error does not restart the task. Scroll to the bottom of the conversation to follow new messages.</p>
+  <p data-review-reveal>If the task asks a question, answer it in the conversation. For a permission or budget block, contact the person who manages that setting.</p>
+  <h3 data-review-reveal id="delegated-work">Where can I see delegated work?</h3>
+  <p data-review-reveal>Open Agents beside the conversation and select a delegated task to read its progress and result. Open Files to inspect the available outputs.</p>
+  </section>
+<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="file-questions" aria-labelledby="file-questions-title"><h2 data-review-reveal id="file-questions-title">Files and GDS</h2>
+<h3 data-review-reveal id="result-files">Which result files should I look for?</h3>
+  <p data-review-reveal>A GDS file stores the exported physical layout. JSON and text files can contain circuit data, reports, scripts or errors; their contents and source determine what they mean. Available files depend on the steps that actually completed. <a href="#missing-gds">Missing GDS?</a> <a href="#earlier-gds">Check its version and source.</a></p>
+  <h3 data-review-reveal id="missing-gds">Where is my GDS?</h3>
+  <p data-review-reveal>Open layout and evidence from the result card, or select an available GDS in Files. If execution stopped before export, check the circuit and any report that is available.</p>
+  <h3 data-review-reveal id="earlier-gds">Does this GDS belong to my latest run?</h3>
+  <p data-review-reveal>Open the GDS and check the design version and source in its file details. A reused file keeps its original source. Compare the reports from each version when checking a revision.</p>
+<h3 data-review-reveal id="compare-revisions">How do I compare two versions?</h3>
+<p data-review-reveal>In the revision view, switch between Before, After and Difference. Read the report for each version and compare spectra when both versions have matching simulation data. <a href="/lumoros-ui-preview/showcase/design-revisions/">Open the microring revision example</a></p>
+<h3 data-review-reveal id="case-scope">What does the case study demonstrate?</h3>
+  <p data-review-reveal>The 1 × 8 splitter records a manual engineering run. Fourteen physical checks passed and independent GDS readback matched all 15 connections.</p>
+  <a class="text-link" href="/lumoros-ui-preview/examples/1x8-splitter/">Read the recorded case <span aria-hidden="true">→</span></a>
+</section>
+
+    </main>
+    <footer class="site-footer"><div class="frame footer-inner"><span class="footer-copyright">© 2026 LUMOROS</span><ul class="footer-channels" aria-label="Contact and social channels"><li><span role="img" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8a10.3 10.3 0 0 0-3.26 20.07c.5.09.69-.21.69-.5l-.01-1.89c-2.82.62-3.43-1.2-3.43-1.2-.46-1.18-1.13-1.5-1.13-1.5-.92-.62.07-.61.07-.61 1.02.07 1.55 1.06 1.55 1.06.9 1.55 2.37 1.1 2.95.84.09-.65.35-1.1.64-1.35-2.26-.26-4.63-1.13-4.63-5.04 0-1.11.4-2.02 1.04-2.73-.1-.26-.45-1.3.1-2.7 0 0 .85-.28 2.78 1.04a9.7 9.7 0 0 1 5.06 0c1.93-1.32 2.78-1.04 2.78-1.04.55 1.4.2 2.44.1 2.7.65.71 1.04 1.62 1.04 2.73 0 3.92-2.38 4.78-4.66 5.03.37.32.7.94.7 1.9l-.02 2.76c0 .28.18.59.7.49A10.3 10.3 0 0 0 12 1.8Z"/></svg></span></li><li><span role="img" aria-label="小红书" title="小红书"><span class="footer-xiaohongshu" lang="zh-Hans" aria-hidden="true">小红书</span></span></li><li><span role="img" aria-label="微信" title="微信"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.1 3.2C4.6 3.2 1 6 1 9.4c0 2 1.1 3.5 3 4.7l-.6 2.1 2.5-1.3a10 10 0 0 0 2.2.5 5.7 5.7 0 0 1-.1-1.1c0-3.4 3.2-6 7.1-6 .6 0 1.3.1 1.9.2-.6-3-3.9-5.3-7.9-5.3Z"/><path d="M16 9.5c-3.8 0-6.8 2.3-6.8 5.2 0 3 3 5.3 6.8 5.3.9 0 1.7-.1 2.4-.4l2 1.1-.4-1.8c1.7-.9 2.8-2.5 2.8-4.2 0-2.9-3-5.2-6.8-5.2Z"/><g fill="#fff"><circle cx="6.4" cy="8.4" r="1"/><circle cx="11.7" cy="8.4" r="1"/><circle cx="13.6" cy="13.8" r=".88"/><circle cx="18.4" cy="13.8" r=".88"/></g></svg></span></li><li><span role="img" aria-label="B 站" title="B 站"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.8 2.9 3.4 4m7-4-3.4 4"/><rect x="2.7" y="6.9" width="18.6" height="13.9" rx="4"/><path d="m7.1 13.9 2.5-.9m4.8 0 2.5.9M10.8 16.9c.7.7 1.7.7 2.4 0"/></svg></span></li><li><span role="img" aria-label="Email" title="Email"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.8" width="19" height="14.4" rx="2.3"/><path d="m3 7.1 8.2 6a1.4 1.4 0 0 0 1.6 0l8.2-6"/></svg></span></li></ul></div></footer>
+    <dialog id="site-menu" class="site-menu" aria-label="Main navigation"><div class="menu-head frame"><a class="brand" href="/lumoros-ui-preview/home/" aria-label="LUMOROS home"><img src="/lumoros-ui-preview/assets/lumoros-logo.svg" alt="" width="148" height="38"></a><div class="header-actions"><button data-lg-decorate type="button" class="menu-close" aria-label="Close navigation" autofocus><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></div><div class="menu-body"><nav class="site-menu-nav" aria-label="Site pages"><ul><li><a href="/lumoros-ui-preview/product/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5"/></svg><span>Product</span></a></li>
+<li><a href="/lumoros-ui-preview/home/#workflow"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="m10 8-4 8m8-8 4 8"/></svg><span>Workflow</span></a></li>
+<li><a href="/lumoros-ui-preview/showcase/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="16" cy="8" r="1"/><path d="m3 17 6-6 4 4 3-3 5 5"/></svg><span>Showcase</span></a></li>
+<li><a href="/lumoros-ui-preview/examples/1x8-splitter/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h8M8 17h5"/></svg><span>Case study</span></a></li>
+<li><a href="/lumoros-ui-preview/quickstart/" aria-current="page"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg><span>Quick start</span></a></li></ul></nav></div></dialog>
+  <script type="module">
+for (const card of document.querySelectorAll("[data-request-template]")) {
+  const button = card.querySelector("[data-copy-request]");
+  const text = card.querySelector("pre");
+  const status = card.querySelector('[role="status"]');
+  if (!button || !text || !status) continue;
+  button.addEventListener("click", async () => {
+    button.disabled = true;
+    status.textContent = "";
+    try {
+      if (!navigator.clipboard?.writeText)
+        throw new Error("Clipboard unavailable");
+      await navigator.clipboard.writeText(text.textContent.trim());
+      status.textContent = document.documentElement.lang === "zh-CN"
+        ? "已复制需求。请在发送前修改方括号中的内容。"
+        : "Request copied. Edit the bracketed fields before sending.";
+    } catch {
+      text.focus({ preventScroll: true });
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const selection = getSelection();
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      status.textContent = document.documentElement.lang === "zh-CN"
+        ? "剪贴板不可用。请手动复制已选中的需求。"
+        : "Clipboard unavailable. Copy the selected request manually.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+  button.hidden = false;
+}
+
+</script>
+<script type="module" src="/lumoros-ui-preview/assets/site-localization.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/site-navigation.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/scroll-reveal.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/liquid-glass-review.js"></script>
+</body>
+</html>

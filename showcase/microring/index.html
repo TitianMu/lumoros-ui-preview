@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-liquid-review="mist" data-review-page="microring">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Inspect a silicon microring modulator in 3D and compare its coupling gap and silicon rib with the published dimensions.">
+  <title>Silicon microring modulator · LUMOROS</title>
+  <link rel="icon" href="/lumoros-ui-preview/assets/lumoros-mark.svg">
+  <link rel="stylesheet" href="./study.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-theme.css">
+</head>
+<body>
+<header class="mast"><a class="brand" href="/lumoros-ui-preview/home/" aria-label="LUMOROS home"><img src="/lumoros-ui-preview/assets/lumoros-mark.svg" alt=""><strong>LUMOROS</strong></a><span class="sep" aria-hidden="true"></span><a href="/lumoros-ui-preview/showcase/" aria-label="Back to Showcase">← Showcase</a><a class="source-link" href="https://doi.org/10.1038/s44172-023-00115-x" target="_blank" rel="noreferrer">Source paper ↗</a></header>
+<main><div class="title"><h1>Silicon microring modulator</h1><p>Inspect the package, the optical interface and the dimensions that set the coupling gap.</p></div>
+<div class="workspace"><section class="viewport" aria-label="Three-dimensional device">
+<div class="viewport-bar"><span class="live-dot"></span><span id="canvas-title">Package overview</span><span class="unit-label" id="mode-label">Assembly</span></div>
+<div class="stage" id="stage"><img class="poster" src="./package.webp" alt="Illustrative graphite package with two dies, copper bumps and a fiber interface"><div id="mount"></div><div id="markers" class="markers"></div><div class="ruler" id="ruler" hidden><span id="rule-label"></span><i id="rule-line"></i></div>
+<div class="camera camera-controls" hidden><button id="plan" title="Look perpendicular to the measurement plane" aria-pressed="false">Plan view</button><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset this view" title="Reset this view">↺</button></div></div>
+<div class="stage-foot"><span id="hint">Package illustration</span><span id="view-index"></span></div>
+<nav class="views" aria-label="Inspection views" hidden></nav></section>
+<aside id="panel" aria-label="Device inspection"><button id="toggle-panel" aria-expanded="true" aria-controls="inspection">Inspection details <span>⌄</span></button><div id="inspection"><div class="category" id="category">Published geometry</div><h2 id="part">Silicon rib</h2><p id="intro">Nominal dimensions of the single-bus silicon racetrack reported by Hu et al.</p>
+<dl id="facts"><div><dt>Bend radius</dt><dd>8 µm</dd></div><div><dt>Edge spacing</dt><dd>280 nm</dd></div><div><dt>Rib width</dt><dd>420 nm</dd></div><div><dt>Silicon / slab</dt><dd>220 / 70 nm</dd></div></dl>
+<div class="nexts" id="nexts"></div><details id="evidence" open><summary>Geometry source</summary><p id="note">Structure reconstructed from published dimensions. The package is illustrative.</p><a id="citation" href="https://doi.org/10.1038/s44172-023-00115-x" target="_blank" rel="noreferrer">Hu et al. · Fig. 1 ↗</a></details>
+<details id="response" hidden><summary>Through-port response</summary><p>Illustrative single-bus response, normalized power versus frequency detuning.</p><svg id="spectrum" viewBox="0 0 280 126" aria-label="Teaching spectrum with a single central transmission minimum" role="img"></svg><p class="equation">Round-trip amplitude a = 0.95<br>Self-coupling amplitude r = 0.92</p><small>Fixed teaching coefficients. Independent of the chip measurements.</small></details></div></aside></div>
+<div class="fallback" id="fallback"><strong>Static device study</strong><span>Package illustration and nominal geometry from the published device. </span><a href="./geometry.webp">Open the dimensioned plate ↗</a></div>
+</main><script type="module" src="/lumoros-ui-preview/assets/site-localization.js"></script><script type="module" src="./viewer.js"></script></body></html>

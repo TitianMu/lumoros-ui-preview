@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-liquid-review="mist" data-review-page="splitter">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="application-name" content="LUMOROS">
+    <meta name="description" content="See the logical circuit and exported layout of a three-stage optical splitter made with the SiEPIC EBeam PDK.">
+    <title>1 × 8 optical splitter · LUMOROS</title>
+    <link rel="icon" href="/lumoros-ui-preview/assets/lumoros-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/lumoros-ui-preview/assets/site.css">
+  <link rel="stylesheet" href="/lumoros-ui-preview/assets/site-navigation.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-review.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/scroll-reveal.css">
+<link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-theme.css">
+</head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    
+    <header class="masthead" data-glass-header><div class="header-surface" aria-hidden="true"></div><div class="frame header-inner"><a class="brand" href="/lumoros-ui-preview/home/" aria-label="LUMOROS home"><img src="/lumoros-ui-preview/assets/lumoros-logo.svg" alt="" width="148" height="38"></a><div class="header-actions" data-enhanced-controls hidden><button data-lg-decorate type="button" class="language-button" data-language-toggle aria-label="Switch to Chinese"><span lang="en">EN</span><span class="language-separator" aria-hidden="true">/</span><span lang="zh-Hans">中</span></button><button data-lg-decorate type="button" class="menu-toggle" aria-label="Open navigation" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div><noscript><details class="no-script-menu"><summary>Menu</summary><nav aria-label="Main navigation"><a href="/lumoros-ui-preview/product/">Product</a>
+<a href="/lumoros-ui-preview/home/#workflow">Workflow</a>
+<a href="/lumoros-ui-preview/showcase/">Showcase</a>
+<a href="/lumoros-ui-preview/examples/1x8-splitter/" aria-current="page">Case study</a>
+<a href="/lumoros-ui-preview/quickstart/">Quick start</a></nav></details></noscript></div></header>
+    <main id="main" class="frame" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/lumoros-ui-preview/home/">Home</a><span aria-hidden="true">/</span><span>Case study</span></nav>
+<header class="page-intro">
+  <h1>1 × 8 optical splitter</h1>
+  <p data-review-reveal>One input feeds seven Y splitters across three stages. The last four splitters connect to eight output waveguides.</p>
+</header>
+
+<fieldset class="gallery" data-lg-tabs>
+  <legend>Circuit views</legend>
+  <input class="gallery-radio" type="radio" id="layout-view" name="circuit-view" aria-controls="layout-figure" checked>
+  <label for="layout-view" data-lg-tab>Physical layout</label>
+  <input class="gallery-radio" type="radio" id="circuit-view" name="circuit-view" aria-controls="circuit-figure">
+  <label for="circuit-view" data-lg-tab>Logical circuit</label>
+  <figure data-review-reveal id="layout-figure" class="gallery-figure">
+    <div class="image-stage"><img src="/lumoros-ui-preview/assets/splitter-layout.png" width="944" height="543"
+      alt="Routed waveguides branch from one input on the left to eight vertically spaced outputs on the right."></div>
+    <figcaption><span>Physical layout on a 1,400 × 800 µm die.</span></figcaption>
+  </figure>
+  <figure data-review-reveal id="circuit-figure" class="gallery-figure">
+    <div class="image-stage"><img src="/lumoros-ui-preview/assets/splitter-circuit.png" width="674" height="532"
+      alt="Logical schematic connecting one input straight waveguide, seven Y splitters and eight output straight waveguides."></div>
+    <figcaption><span>Logical circuit with the input, splitters and eight named output ports.</span></figcaption>
+  </figure>
+</fieldset>
+
+<section data-review-reveal-group class="case-evidence section-rule" aria-labelledby="evidence-title">
+  <div><h2 data-review-reveal id="evidence-title">What was checked</h2>
+    <p data-review-reveal>This manual tool run started with a circuit graph for the SiEPIC EBeam PDK. The synthesis, placement and routing tools produced the physical layout and exported it as GDS.</p>
+  </div>
+  <dl class="measurements">
+    <div><dt>Device instances</dt><dd>16 <small>Seven Y splitters and nine straight waveguides</small></dd></div>
+    <div><dt>Routed connections</dt><dd>15 <small>Each logical connection matched its physical path in an independent KLayout readback of the GDS.</small></dd></div>
+    <div><dt>Physical checks passed</dt><dd>14 <small>The checks cover layout geometry and connectivity. Optical spectra were outside the scope of this run.</small></dd></div>
+  </dl>
+</section>
+<div class="next-section"><a class="text-link" href="/lumoros-ui-preview/quickstart/">Open the quick start <span aria-hidden="true">→</span></a></div>
+
+    </main>
+    <footer class="site-footer"><div class="frame footer-inner"><span class="footer-copyright">© 2026 LUMOROS</span><ul class="footer-channels" aria-label="Contact and social channels"><li><span role="img" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8a10.3 10.3 0 0 0-3.26 20.07c.5.09.69-.21.69-.5l-.01-1.89c-2.82.62-3.43-1.2-3.43-1.2-.46-1.18-1.13-1.5-1.13-1.5-.92-.62.07-.61.07-.61 1.02.07 1.55 1.06 1.55 1.06.9 1.55 2.37 1.1 2.95.84.09-.65.35-1.1.64-1.35-2.26-.26-4.63-1.13-4.63-5.04 0-1.11.4-2.02 1.04-2.73-.1-.26-.45-1.3.1-2.7 0 0 .85-.28 2.78 1.04a9.7 9.7 0 0 1 5.06 0c1.93-1.32 2.78-1.04 2.78-1.04.55 1.4.2 2.44.1 2.7.65.71 1.04 1.62 1.04 2.73 0 3.92-2.38 4.78-4.66 5.03.37.32.7.94.7 1.9l-.02 2.76c0 .28.18.59.7.49A10.3 10.3 0 0 0 12 1.8Z"/></svg></span></li><li><span role="img" aria-label="小红书" title="小红书"><span class="footer-xiaohongshu" lang="zh-Hans" aria-hidden="true">小红书</span></span></li><li><span role="img" aria-label="微信" title="微信"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.1 3.2C4.6 3.2 1 6 1 9.4c0 2 1.1 3.5 3 4.7l-.6 2.1 2.5-1.3a10 10 0 0 0 2.2.5 5.7 5.7 0 0 1-.1-1.1c0-3.4 3.2-6 7.1-6 .6 0 1.3.1 1.9.2-.6-3-3.9-5.3-7.9-5.3Z"/><path d="M16 9.5c-3.8 0-6.8 2.3-6.8 5.2 0 3 3 5.3 6.8 5.3.9 0 1.7-.1 2.4-.4l2 1.1-.4-1.8c1.7-.9 2.8-2.5 2.8-4.2 0-2.9-3-5.2-6.8-5.2Z"/><g fill="#fff"><circle cx="6.4" cy="8.4" r="1"/><circle cx="11.7" cy="8.4" r="1"/><circle cx="13.6" cy="13.8" r=".88"/><circle cx="18.4" cy="13.8" r=".88"/></g></svg></span></li><li><span role="img" aria-label="B 站" title="B 站"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.8 2.9 3.4 4m7-4-3.4 4"/><rect x="2.7" y="6.9" width="18.6" height="13.9" rx="4"/><path d="m7.1 13.9 2.5-.9m4.8 0 2.5.9M10.8 16.9c.7.7 1.7.7 2.4 0"/></svg></span></li><li><span role="img" aria-label="Email" title="Email"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.8" width="19" height="14.4" rx="2.3"/><path d="m3 7.1 8.2 6a1.4 1.4 0 0 0 1.6 0l8.2-6"/></svg></span></li></ul></div></footer>
+    <dialog id="site-menu" class="site-menu" aria-label="Main navigation"><div class="menu-head frame"><a class="brand" href="/lumoros-ui-preview/home/" aria-label="LUMOROS home"><img src="/lumoros-ui-preview/assets/lumoros-logo.svg" alt="" width="148" height="38"></a><div class="header-actions"><button data-lg-decorate type="button" class="menu-close" aria-label="Close navigation" autofocus><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></div><div class="menu-body"><nav class="site-menu-nav" aria-label="Site pages"><ul><li><a href="/lumoros-ui-preview/product/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5"/></svg><span>Product</span></a></li>
+<li><a href="/lumoros-ui-preview/home/#workflow"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="m10 8-4 8m8-8 4 8"/></svg><span>Workflow</span></a></li>
+<li><a href="/lumoros-ui-preview/showcase/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="16" cy="8" r="1"/><path d="m3 17 6-6 4 4 3-3 5 5"/></svg><span>Showcase</span></a></li>
+<li><a href="/lumoros-ui-preview/examples/1x8-splitter/" aria-current="page"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h8M8 17h5"/></svg><span>Case study</span></a></li>
+<li><a href="/lumoros-ui-preview/quickstart/"><svg viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg><span>Quick start</span></a></li></ul></nav></div></dialog>
+  <script type="module" src="/lumoros-ui-preview/assets/site-localization.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/site-navigation.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/scroll-reveal.js"></script>
+<script type="module" src="/lumoros-ui-preview/assets/liquid-glass-review.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+/* Isolated review themes. Shared geometry keeps the two treatments comparable. */
+:root[data-liquid-review] {
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #172a33;
+  --muted: #495b64;
+  --link: #25576a;
+  --line: #c5ced3;
+  --border: rgb(44 65 75 / .18);
+  --tone: #edf1f1;
+  --surface: #fff;
+  --nav: rgb(255 255 255 / .88);
+  --sheet: rgb(254 254 254 / .95);
+  --accent: #1b4150;
+  --accent-text: #fff;
+  --ring-glow: rgb(160 196 192 / .26);
+  --ambient: rgb(199 200 204 / .10);
+  --focus: #157895;
+  --shadow: rgb(29 56 64 / .09);
+  --sketch-border: rgb(255 255 255 / .83);
+  --glaze: radial-gradient(ellipse at 77% 34%, var(--ring-glow), transparent 56%),
+    radial-gradient(ellipse at 24% 10%, var(--ambient), transparent 55%),
+    linear-gradient(128deg, var(--surface), var(--tone));
+  --header-height: 84px;
+  background: var(--paper);
+  scrollbar-color: var(--line) var(--paper);
+}
+
+:root[data-liquid-review="graphite"] {
+  color-scheme: dark;
+  --paper: #111820;
+  --ink: #e9f3f7;
+  --muted: #b2c5d0;
+  --link: #9cdded;
+  --line: #3e5360;
+  --border: rgb(162 208 225 / .24);
+  --tone: #1c3039;
+  --surface: #18242e;
+  --nav: rgb(22 33 43 / .88);
+  --sheet: rgb(24 37 48 / .96);
+  --accent: #a8e4f3;
+  --accent-text: #0d2731;
+  --ring-glow: rgb(71 154 165 / .36);
+  --ambient: rgb(83 109 152 / .24);
+  --focus: #a6eaff;
+  --lg-focus: var(--focus);
+  --lg-selection-color: #304852;
+  --shadow: rgb(3 9 13 / .45);
+  --sketch-border: rgb(179 224 237 / .22);
+}
+
+[data-liquid-review]:not([data-review-page="microring"]) body {
+  color: var(--ink);
+  background: var(--paper);
+}
+[data-liquid-review] :focus-visible {
+  outline-color: var(--focus);
+}
+[data-liquid-review] a {
+  text-decoration-color: color-mix(in srgb, var(--link), transparent 38%);
+}
+[data-liquid-review] .masthead {
+  isolation: isolate;
+}
+[data-liquid-review] .header-surface {
+  border: 1px solid transparent;
+  border-bottom-color: var(--border);
+  background: linear-gradient(107deg, var(--nav), color-mix(in srgb, var(--nav), var(--tone) 45%));
+  box-shadow: none;
+}
+[data-liquid-review] .masthead[data-scrolled] .header-surface {
+  border-color: var(--border);
+  background: var(--nav);
+  box-shadow: inset 0 1px 0 var(--sketch-border), 0 10px 28px var(--shadow);
+}
+[data-liquid-review] .header-inner .brand img,
+[data-liquid-review] .menu-head .brand img {
+  width: clamp(130px, 13vw, 172px);
+}
+[data-liquid-review="graphite"] .header-inner .brand img,
+[data-liquid-review="graphite"] .menu-head .brand img {
+  filter: brightness(0) invert(1);
+}
+[data-liquid-review] .menu-toggle,
+[data-liquid-review] .menu-close,
+[data-liquid-review] .language-button,
+[data-liquid-review] button[data-copy-request] {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface), transparent 21%);
+  color: var(--ink);
+  box-shadow: inset 0 1px 0 var(--sketch-border);
+}
+[data-liquid-review] .menu-toggle:hover,
+[data-liquid-review] .menu-close:hover,
+[data-liquid-review] .language-button:hover,
+[data-liquid-review] button[data-copy-request]:hover {
+  background: var(--tone);
+}
+[data-liquid-review] .language-button {
+  padding-inline: .8rem;
+}
+[data-liquid-review] .language-separator,
+[data-liquid-review] .language-button [lang="zh-Hans"],
+[data-liquid-review][lang="zh-CN"] .language-button [lang="en"] {
+  color: var(--muted);
+}
+[data-liquid-review][lang="zh-CN"] .language-button [lang="zh-Hans"] {
+  color: var(--ink);
+}
+[data-liquid-review] .site-menu {
+  color: var(--ink);
+  border-color: var(--border);
+  background: var(--glaze), var(--sheet);
+  box-shadow: inset 0 1px 0 var(--sketch-border), 0 18px 56px var(--shadow);
+}
+[data-liquid-review] .site-menu::backdrop {
+  background: rgb(14 27 38 / .26);
+}
+[data-liquid-review] .site-menu-nav {
+  width: min(calc(100% - 3rem), 72rem);
+  margin-inline: auto;
+}
+[data-liquid-review] .site-menu-nav li:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+}
+[data-liquid-review] .site-menu-nav a {
+  min-height: clamp(66px, 10vh, 98px);
+  border-radius: .5rem;
+}
+[data-liquid-review] .site-menu-nav a:hover {
+  color: var(--link);
+  background: color-mix(in srgb, var(--tone), transparent 38%);
+}
+[data-liquid-review] .no-script-menu nav {
+  background: var(--surface);
+}
+
+[data-liquid-review] .twin-hero {
+  min-height: clamp(450px, 42vw, 610px);
+  padding: clamp(55px, 7.2vw, 106px) 0;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  gap: clamp(1.25rem, 4.1vw, 4.5rem);
+  background: radial-gradient(ellipse 30% 48% at 70% 48%, rgb(168 200 199 / .18), transparent 100%),
+    radial-gradient(ellipse 19% 40% at 81% 64%, rgb(230 222 207 / .15), transparent 100%);
+  border-bottom: 1px solid var(--border);
+}
+[data-liquid-review] .twin-hero::before,
+[data-liquid-review] #product.product-section::before {
+  content: none;
+}
+[data-liquid-review] .twin-hero::after {
+  inset: 0;
+  --drift-ink: color-mix(in srgb, var(--link), transparent 70%);
+  --drift-faint: color-mix(in srgb, var(--link), transparent 84%);
+}
+[data-liquid-review] .twin-copy {
+  z-index: 1;
+}
+[data-liquid-review] .twin-hero .home-title {
+  margin: 0;
+  max-width: 430px;
+}
+[data-liquid-review] .twin-hero .home-title img {
+  width: 100%;
+  height: auto;
+}
+[data-liquid-review] .twin-hero .tagline {
+  max-width: 17ch;
+  margin-block-start: clamp(.9rem, 2vw, 1.7rem);
+  color: var(--ink);
+  font-size: clamp(1.65rem, 3.2vw, 3.25rem);
+  font-weight: 530;
+  letter-spacing: -.052em;
+  line-height: 1.11;
+  text-wrap: balance;
+}
+[data-liquid-review][lang="zh-CN"] .twin-hero .tagline {
+  max-width: 15ch;
+  letter-spacing: -.024em;
+}
+[data-liquid-review] .twin-hero .actions {
+  gap: .6rem 1.2rem;
+  margin-block-start: clamp(1.25rem, 2.4vw, 2.05rem);
+}
+[data-liquid-review] .twin-hero [data-lg-hero-entry],
+[data-liquid-review] .twin-hero .hero-entry {
+  --accent: #095de0;
+  --accent-text: #fff;
+}
+[data-liquid-review] .twin-hero .hero-entry {
+  min-height: 48px;
+  padding-inline: 1.25rem;
+}
+[data-liquid-review] .twin-hero .text-link {
+  color: var(--ink);
+  text-decoration-color: var(--line);
+}
+
+[data-liquid-review="graphite"] .twin-art,
+[data-liquid-review="graphite"] .twin-particles {
+  filter: invert(1) hue-rotate(179deg) saturate(.69) brightness(.88);
+}
+[data-liquid-review] .button,
+[data-liquid-review] .twin-hero .button {
+  min-height: 48px;
+  padding: .58rem 1.15rem;
+  border: 1px solid color-mix(in srgb, var(--accent), var(--sketch-border) 28%);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 650;
+  font-size: .95rem;
+  white-space: nowrap;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--accent-text), transparent 70%);
+}
+[data-liquid-review] .button:hover,
+[data-liquid-review] .twin-hero .button:hover {
+  background: color-mix(in srgb, var(--accent), var(--ink) 13%);
+}
+
+[data-liquid-review] #product.product-section {
+  border-top: 0;
+  padding-block-start: clamp(48px, 6.3vw, 90px);
+}
+[data-liquid-review] .section-rule {
+  border-color: var(--border);
+}
+[data-liquid-review] .section-name {
+  font-size: .89rem;
+  font-weight: 670;
+  color: var(--link);
+}
+[data-liquid-review] h2 {
+  font-weight: 610;
+  letter-spacing: -.039em;
+}
+[data-liquid-review] .text-link {
+  text-decoration-thickness: 1px;
+}
+[data-liquid-review] .breadcrumb {
+  margin-block-start: .9rem;
+}
+[data-liquid-review] .page-intro {
+  padding-block: clamp(.8rem, 2.1vw, 1.8rem) clamp(1.9rem, 4vw, 3.4rem);
+}
+[data-liquid-review] .page-intro h1 {
+  font-weight: 620;
+  letter-spacing: -.051em;
+}
+[data-liquid-review] .page-intro .actions {
+  margin-block-start: 1.4rem;
+}
+[data-liquid-review] .workflow-module {
+  --ink: inherit;
+  --muted: inherit;
+  --selected: var(--tone);
+  color: inherit;
+}
+[data-liquid-review] .workflow-module .step-copy p {
+  color: inherit;
+}
+[data-liquid-review] .workflow-module .step-link,
+[data-liquid-review] .workflow-module .step-link[aria-selected="true"] {
+  color: inherit;
+  border-radius: .8rem;
+}
+[data-liquid-review] .workflow-module .step-link:hover {
+  background: color-mix(in srgb, var(--tone), transparent 35%);
+}
+[data-liquid-review] .workflow-module .step-number,
+[data-liquid-review] .workflow-module .step-link[aria-selected="true"] .step-number {
+  color: var(--link);
+}
+[data-liquid-review] .workflow-module .image-frame,
+[data-liquid-review] .example-thumbnail,
+[data-liquid-review] .product-figure .image-frame,
+[data-liquid-review] .vision-image,
+[data-liquid-review] .vision-original,
+[data-liquid-review] .image-stage {
+  border: 1px solid var(--border);
+  border-radius: clamp(.7rem, 1.45vw, 1.2rem);
+  box-shadow: 0 10px 34px var(--shadow);
+}
+[data-liquid-review] .vision-caption {
+  color: #3b5a61;
+}
+[data-liquid-review] [data-lg-card] {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(20px, 3.2vw, 40px);
+  border-radius: clamp(18px, 2.5vw, 28px);
+  border: 1px solid var(--border);
+  background: var(--glaze);
+}
+[data-liquid-review] .vision-preview [data-lg-card] h2 {
+  max-width: none;
+}
+[data-liquid-review] .gallery > label,
+[data-liquid-review] .vision-gallery > label {
+  color: var(--ink);
+  padding-inline: 1rem;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+[data-liquid-review] .gallery > input:checked + label,
+[data-liquid-review] .vision-gallery > input:checked + label {
+  color: var(--ink);
+  background: var(--tone);
+  border-color: var(--link);
+}
+[data-liquid-review] .gallery-radio:focus-visible + label,
+[data-liquid-review] .vision-radio:focus-visible + label {
+  outline-color: var(--focus);
+}
+[data-liquid-review] .handoff {
+  margin-block: .9rem clamp(2.75rem, 6.5vw, 6rem);
+  padding: clamp(23px, 4vw, 56px);
+  background: var(--glaze);
+  border: 1px solid var(--border);
+  border-radius: clamp(22px, 3vw, 36px);
+  box-shadow: inset 0 1px 0 var(--sketch-border);
+}
+[data-liquid-review] .site-footer {
+  background: color-mix(in srgb, var(--tone), var(--paper) 68%);
+  border-color: var(--border);
+}
+[data-liquid-review] .footer-inner {
+  color: var(--ink);
+}
+[data-liquid-review="graphite"] .footer-xiaohongshu {
+  color: var(--paper);
+  background: var(--ink);
+}
+
+/* The microring keeps its existing strict CSP and neutral geometry canvas. */
+[data-review-page="microring"] body {
+  background: var(--paper);
+  color: var(--ink);
+}
+[data-review-page="microring"] .mast {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  background: var(--nav);
+  color: var(--muted);
+  border-color: var(--border);
+  backdrop-filter: blur(20px);
+}
+[data-review-page="microring"] .mast a,
+[data-review-page="microring"] .mast .brand {
+  color: var(--link);
+}
+[data-review-page="microring"] .title h1 {
+  color: var(--ink);
+}
+[data-review-page="microring"] .workspace {
+  border-color: var(--border);
+  border-radius: clamp(12px, 2.5vw, 26px);
+  box-shadow: 0 14px 42px var(--shadow);
+}
+[data-review-page="microring"] .viewport {
+  color-scheme: dark;
+  color: #e9f3f7;
+}
+[data-review-page="microring"] #panel {
+  color: var(--ink);
+  background: var(--surface);
+}
+[data-review-page="microring"] #panel dt {
+  color: var(--muted);
+}
+[data-review-page="microring"] #panel a,
+[data-review-page="microring"] .fallback a,
+[data-review-page="microring"] .category {
+  color: var(--link);
+}
+[data-review-page="microring"] .fallback strong {
+  color: var(--ink);
+}
+[data-review-page="microring"] .views {
+  background: var(--surface);
+  gap: 7px;
+  padding: 9px 10px;
+}
+[data-review-page="microring"] .views button,
+[data-review-page="microring"] .nexts button,
+[data-review-page="microring"] #toggle-panel {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: linear-gradient(155deg, var(--surface), var(--tone));
+  color: var(--ink);
+  box-shadow: inset 0 1px 0 var(--sketch-border);
+}
+[data-review-page="microring"] .views button[aria-pressed="true"] {
+  border-color: var(--link);
+  color: var(--ink);
+  background: var(--tone);
+}
+[data-review-page="microring"] .camera {
+  border-radius: 999px;
+  background: rgb(27 47 60 / .82);
+  backdrop-filter: blur(12px);
+}
+[data-review-page="microring"] .camera button {
+  min-height: 36px;
+  min-width: 36px;
+}
+
+@media (max-width: 800px) {
+  :root[data-liquid-review] { --header-height: 72px; }
+  [data-liquid-review] .twin-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: auto;
+    gap: clamp(12px, 4vw, 24px);
+    padding-block: clamp(34px, 8vw, 58px) 18px;
+    background: radial-gradient(ellipse at 59% 70%, rgb(168 200 199 / .18), transparent 52%);
+  }
+  [data-liquid-review] .twin-hero .home-title {
+    max-width: min(86%, 382px);
+  }
+  [data-liquid-review] .twin-hero .tagline {
+    font-size: clamp(1.67rem, 5.45vw, 2.35rem);
+  }
+  [data-liquid-review] .twin-hero .actions {
+    margin-block-start: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root[data-liquid-review] { --header-height: 68px; }
+  [data-liquid-review] .header-inner .brand img,
+  [data-liquid-review] .menu-head .brand img { width: 126px; }
+  [data-liquid-review] .header-actions { gap: 9px; }
+  [data-liquid-review] .twin-hero .actions {
+    width: 100%;
+    gap: .2rem .75rem;
+    flex-direction: row;
+  }
+}
+@media (min-width: 381px) and (max-width: 420px) {
+  [data-liquid-review] .workflow-module [data-enhanced] .step-link {
+    padding-inline: 8px;
+  }
+}
+@media (forced-colors: active) {
+  [data-liquid-review] .header-surface,
+  [data-liquid-review] .site-menu,
+  [data-liquid-review] .twin-hero {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}
+
+
+[data-liquid-review] .product-section[data-text-only] {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 49rem;
+  gap: .8rem;
+}
+[data-liquid-review] .workflow-module [data-enhanced] .step-panel[data-text-only] .step-copy {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-height: 0;
+  max-width: 39rem;
+  padding: clamp(1.1rem, 3.3vw, 2.2rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: linear-gradient(150deg, var(--surface), var(--tone));
+}
+@media (max-width: 780px) {
+  [data-liquid-review] .workflow-module [data-enhanced] .step-panel[data-text-only] .step-copy {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}
+

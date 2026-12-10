@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">LUMOROS</title>
+  <desc id="desc">An ouroboros around a gold optical ring and two symmetric waveguides.</desc>
+  <g stroke-width="18">
+    <path d="M226.6 144.5A100 100 0 1 1 93.8 34" stroke="#103F65"/>
+    <path d="M28.4 119.3A100 100 0 0 1 93.8 34" stroke="#159BBC"/>
+    <path d="M226.6 144.5A100 100 0 0 1 174.9 216.3" stroke="#159BBC"/>
+  </g>
+  <path d="M105 24C119 16 139 19 157 26C201 43 230 86 230 130L213 116C209 81 183 53 150 49C132 47 116 48 105 24Z" fill="#103F65"/>
+  <circle cx="135" cy="31" r="4" fill="#FFFFFF"/>
+  <g stroke="#103F65" stroke-width="9" stroke-linejoin="round">
+    <path d="M54 119H78C94 119 88 85 128 85C168 85 162 119 178 119H202"/>
+    <path d="M54 137H78C94 137 88 171 128 171C168 171 162 137 178 137H202"/>
+  </g>
+  <circle cx="128" cy="128" r="26" stroke="#D8A53D" stroke-width="10"/>
+</svg>

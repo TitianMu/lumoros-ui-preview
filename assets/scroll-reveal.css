@@ -1,0 +1,19 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-review-reveal-state="pending"]:not(:focus-within) {
+    opacity: 0;
+    translate: 0 18px;
+  }
+
+  [data-review-reveal-state="entered"] {
+    --review-reveal-delay: 0ms;
+    --review-reveal-ease: cubic-bezier(.2, .7, .2, 1);
+    transition: opacity 800ms var(--review-reveal-ease) var(--review-reveal-delay),
+      translate 800ms var(--review-reveal-ease) var(--review-reveal-delay);
+  }
+
+  [data-review-reveal-state="entered"][data-review-reveal-step="1"] { --review-reveal-delay: 65ms; }
+  [data-review-reveal-state="entered"][data-review-reveal-step="2"] { --review-reveal-delay: 130ms; }
+  [data-review-reveal-state="entered"][data-review-reveal-step="3"] { --review-reveal-delay: 195ms; }
+  [data-review-reveal-state="entered"][data-review-reveal-step="4"] { --review-reveal-delay: 260ms; }
+  [data-review-reveal-state="entered"]:focus-within { transition: none; }
+}
