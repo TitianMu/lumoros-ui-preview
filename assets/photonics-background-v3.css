@@ -1,0 +1,148 @@
+html[data-liquid-review="mist"][data-review-page] body {
+  background-color: var(--photonics-paper, #fff);
+  background-image: var(--photonics-desktop, none);
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% 900px;
+}
+
+[data-review-page="home"] {
+  --photonics-desktop: url('./photonics-background/curve-home-desktop.webp'), url('./photonics-background/home-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-home-mobile.webp'), url('./photonics-background/home-mobile.webp');
+}
+html[data-liquid-review="mist"][data-review-page="home"] body {
+  background-size: 100% 900px, 100% 920px;
+}
+[data-review-page="product"] {
+  --photonics-paper: #fdfcf9;
+  --photonics-desktop: url('./photonics-background/curve-product-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-product-mobile.webp');
+}
+[data-review-page="showcase"] {
+  --photonics-paper: #f9fbfd;
+  --photonics-desktop: url('./photonics-background/curve-showcase-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-showcase-mobile.webp');
+}
+[data-review-page="quickstart"] {
+  --photonics-paper: #fafbfa;
+  --photonics-desktop: url('./photonics-background/curve-quickstart-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-quickstart-mobile.webp');
+}
+[data-review-page="splitter"] {
+  --photonics-paper: #fbfcfc;
+  --photonics-desktop: url('./photonics-background/curve-splitter-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-splitter-mobile.webp');
+}
+[data-review-page="design-revisions"] {
+  --photonics-paper: #fdfbfa;
+  --photonics-desktop: url('./photonics-background/curve-design-revisions-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-design-revisions-mobile.webp');
+}
+[data-review-page="microring"] {
+  --photonics-paper: #fafcfd;
+  --photonics-desktop: url('./photonics-background/curve-microring-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-microring-mobile.webp');
+}
+[data-review-page="not-found"] {
+  --photonics-paper: #fcfdfd;
+  --photonics-desktop: url('./photonics-background/curve-not-found-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-not-found-mobile.webp');
+}
+[data-review-page="workbench-preview"] {
+  --photonics-paper: #fbfcfa;
+  --photonics-desktop: url('./photonics-background/curve-workbench-preview-desktop.webp');
+  --photonics-mobile: url('./photonics-background/curve-workbench-preview-mobile.webp');
+}
+
+/* Keep the curves in the sections' existing whitespace. */
+html[data-liquid-review="mist"] [data-photonics-band] {
+  position: relative;
+}
+html[data-liquid-review="mist"] [data-photonics-detail] {
+  display: block;
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  inline-size: min(66%, 760px);
+  block-size: clamp(42px, 4.7vw, 68px);
+  background: var(--photonics-detail) center top / 100% 100% no-repeat;
+  pointer-events: none;
+}
+html[data-liquid-review="mist"] [data-photonics-align="start"] {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+html[data-liquid-review="mist"] [data-photonics-detail="arc-flow"] {
+  inset-block-start: -18px;
+  inline-size: min(73%, 835px);
+  block-size: clamp(65px, 7.2vw, 103px);
+  --photonics-detail: url('./photonics-background/curve-band-flow.webp');
+}
+html[data-liquid-review="mist"] [data-photonics-band="outer"] > [data-photonics-detail] {
+  inset-block: auto 0;
+  inset-inline-end: clamp(15px, 3.3vw, 60px);
+  inline-size: min(48%, 495px);
+  block-size: 26px;
+}
+[data-photonics-detail="arc-rise"] { --photonics-detail: url('./photonics-background/curve-band-rise.webp'); }
+[data-photonics-detail="arc-drift"] { --photonics-detail: url('./photonics-background/curve-band-drift.webp'); }
+[data-photonics-detail="arc-turn"] { --photonics-detail: url('./photonics-background/curve-band-turn.webp'); }
+[data-photonics-detail="arc-tide"] { --photonics-detail: url('./photonics-background/curve-band-tide.webp'); }
+
+@media (min-width: 1320px) {
+  html[data-liquid-review="mist"][data-review-page="home"] #workflow[data-photonics-band]::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 150px;
+    inset-inline-end: calc(100% + 8px);
+    inline-size: min(135px, calc((100vw - 72rem) / 2 - 18px));
+    block-size: 600px;
+    background: url('./photonics-background/curve-band-flow-edge.webp') center / 100% 100% no-repeat;
+    pointer-events: none;
+  }
+}
+@media (min-width: 801px) and (max-width: 1160px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-size: 1440px 900px;
+  }
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-size: 1260px 760px, 1260px 760px;
+  }
+}
+@media (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-image: var(--photonics-mobile, none);
+    background-position: right top;
+    background-size: 390px 870px;
+  }
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-size: 390px 870px, 390px 870px;
+  }
+  html[data-liquid-review="mist"] [data-photonics-detail],
+  html[data-liquid-review="mist"] [data-photonics-detail="arc-flow"] {
+    inset-block-start: 2px;
+    inline-size: min(72%, 360px);
+    block-size: 27px;
+  }
+  html[data-liquid-review="mist"] [data-photonics-band="outer"] > [data-photonics-detail] {
+    block-size: 17px;
+  }
+}
+@media (min-width: 481px) and (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-position: center top;
+  }
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-position: center top, right -135px top;
+  }
+}
+@media (forced-colors: active) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-color: Canvas;
+    background-image: none;
+  }
+  html[data-liquid-review="mist"] [data-photonics-detail],
+  html[data-liquid-review="mist"][data-review-page="home"] #workflow[data-photonics-band]::before {
+    display: none;
+  }
+}
