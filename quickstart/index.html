@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-review.css">
 <link rel="stylesheet" href="/lumoros-ui-preview/assets/scroll-reveal.css">
 <link rel="stylesheet" href="/lumoros-ui-preview/assets/liquid-glass-theme.css">
-  <link rel="stylesheet" href="/lumoros-ui-preview/assets/photonics-background.css">
+  <link rel="stylesheet" href="/lumoros-ui-preview/assets/photonics-background-v2.css">
 </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@
   <li><div><h2 data-review-reveal>Inspect the run and files</h2><p data-review-reveal>Follow the execution in the conversation. Open a file in the reading pane, or choose Open layout and evidence from the result card to inspect the layout, read the checks and download the GDS for that version.</p><a class="text-link" href="#run-questions">Find help with a run or file <span aria-hidden="true">↓</span></a></div></li>
   <li><div><h2 data-review-reveal>Ask for a change</h2><p data-review-reveal>Name what should change and what should stay in the same conversation. For supported layout edits, start from an annotation and review the impact before generating a candidate.</p></div></li>
 </ol>
-<section data-review-reveal-group class="request-templates section-rule" id="request-templates" aria-labelledby="templates-title">
+<section data-review-reveal-group class="request-templates section-rule" id="request-templates" aria-labelledby="templates-title" data-photonics-band><span data-photonics-detail="grating" aria-hidden="true"></span>
   <h2 data-review-reveal id="templates-title">Start with a request.</h2>
   <p data-review-reveal class="section-intro">Replace the bracketed fields, then paste into the workbench. Copying a template does not send it.</p>
   <section data-review-reveal-group class="request-template" data-request-template aria-labelledby="capabilities-title">
@@ -63,7 +63,7 @@
   <p data-review-reveal>Yes. Write your request in English or Chinese. Use the language button in the website header to change the interface language.</p>
   <h3 data-review-reveal id="read-only-project">Why can’t I type in this project?</h3><p data-review-reveal>A read-only example is for inspection. Open a project where you have edit access to submit a request. If your own project remains read-only, ask its owner whether execution is enabled.</p>
 </section>
-<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="run-questions" aria-labelledby="run-questions-title"><h2 data-review-reveal id="run-questions-title">Task troubleshooting</h2>
+<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="run-questions" aria-labelledby="run-questions-title" data-photonics-band><span data-photonics-detail="routing" data-photonics-align="start" aria-hidden="true"></span><h2 data-review-reveal id="run-questions-title">Task troubleshooting</h2>
 <h3 data-review-reveal id="blocked-run">Why did my task stop?</h3>
   <p data-review-reveal>Read the status on the task card. Choose <strong>Locate failed step</strong> when available to open the linked tool error. If the card says no failed tool is linked, or the step could not be verified, the workbench has no confirmed tool error for this task.</p>
   <p data-review-reveal>Use <strong>Copy diagnostic summary</strong> to share the confirmed error and task reference with your project maintainer. Reading an error does not restart the task. Scroll to the bottom of the conversation to follow new messages.</p>
@@ -71,7 +71,7 @@
   <h3 data-review-reveal id="delegated-work">Where can I see delegated work?</h3>
   <p data-review-reveal>Open Agents beside the conversation and select a delegated task to read its progress and result. Open Files to inspect the available outputs.</p>
   </section>
-<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="file-questions" aria-labelledby="file-questions-title"><h2 data-review-reveal id="file-questions-title">Files and GDS</h2>
+<section data-review-reveal-group class="run-questions section-rule" data-lg-faq id="file-questions" aria-labelledby="file-questions-title" data-photonics-band><span data-photonics-detail="crossing" aria-hidden="true"></span><h2 data-review-reveal id="file-questions-title">Files and GDS</h2>
 <h3 data-review-reveal id="result-files">Which result files should I look for?</h3>
   <p data-review-reveal>A GDS file stores the exported physical layout. JSON and text files can contain circuit data, reports, scripts or errors; their contents and source determine what they mean. Available files depend on the steps that actually completed. <a href="#missing-gds">Missing GDS?</a> <a href="#earlier-gds">Check its version and source.</a></p>
   <h3 data-review-reveal id="missing-gds">Where is my GDS?</h3>

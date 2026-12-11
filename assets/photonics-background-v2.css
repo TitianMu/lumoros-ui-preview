@@ -1,0 +1,133 @@
+html[data-liquid-review="mist"][data-review-page] body {
+  background-color: var(--photonics-paper, #fff);
+  background-image: var(--photonics-desktop, none);
+  background-position: var(--photonics-position, right clamp(20px, 5vw, 76px) top 98px);
+  background-repeat: no-repeat;
+  background-size: var(--photonics-size, clamp(239px, 24vw, 352px) auto);
+}
+
+[data-review-page="home"] {
+  --photonics-desktop: url('./photonics-background/home-desktop.webp');
+  --photonics-mobile: url('./photonics-background/home-mobile.webp');
+  --photonics-position: center top;
+  --photonics-size: 100% 920px;
+}
+[data-review-page="product"] {
+  --photonics-paper: #fdfcf9;
+  --photonics-desktop: url('./photonics-background/product-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/product-hero-mobile-v2.webp');
+}
+[data-review-page="showcase"] {
+  --photonics-paper: #f9fbfd;
+  --photonics-desktop: url('./photonics-background/showcase-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/showcase-hero-mobile-v2.webp');
+}
+[data-review-page="quickstart"] {
+  --photonics-paper: #fafbfa;
+  --photonics-desktop: url('./photonics-background/quickstart-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/quickstart-hero-mobile-v2.webp');
+}
+[data-review-page="splitter"] {
+  --photonics-paper: #fbfcfc;
+  --photonics-desktop: url('./photonics-background/splitter-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/splitter-hero-mobile-v2.webp');
+}
+[data-review-page="design-revisions"] {
+  --photonics-paper: #fdfbfa;
+  --photonics-desktop: url('./photonics-background/design-revisions-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/design-revisions-hero-mobile-v2.webp');
+}
+[data-review-page="microring"] {
+  --photonics-paper: #fafcfd;
+  --photonics-desktop: url('./photonics-background/microring-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/microring-hero-mobile-v2.webp');
+  --photonics-position: right clamp(20px, 5vw, 76px) top 74px;
+  --photonics-mobile-position: right 12px top 47px;
+  --photonics-mobile-size: 153px 14px;
+}
+[data-review-page="not-found"] {
+  --photonics-paper: #fcfdfd;
+  --photonics-desktop: url('./photonics-background/not-found-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/not-found-hero-mobile-v2.webp');
+  --photonics-mobile-size: min(30vw, 113px) auto;
+}
+[data-review-page="workbench-preview"] {
+  --photonics-paper: #fbfcfa;
+  --photonics-desktop: url('./photonics-background/workbench-preview-hero-v2.webp');
+  --photonics-mobile: url('./photonics-background/workbench-preview-hero-mobile-v2.webp');
+}
+
+/* Section decorations sit in the existing padding above its first heading. */
+html[data-liquid-review="mist"] [data-photonics-band] {
+  position: relative;
+}
+html[data-liquid-review="mist"] [data-photonics-detail] {
+  display: block;
+  position: absolute;
+  inset-block-start: 5px;
+  inset-inline-end: 0;
+  inline-size: clamp(205px, 21vw, 295px);
+  block-size: 55px;
+  background: var(--photonics-detail, none) center / contain no-repeat;
+  pointer-events: none;
+}
+html[data-liquid-review="mist"] [data-photonics-align="start"] {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+html[data-liquid-review="mist"] [data-photonics-band="outer"] > [data-photonics-detail] {
+  inset-block: auto 0;
+  inset-inline-end: clamp(15px, 3.3vw, 60px);
+  block-size: 30px;
+  background-position: right center;
+}
+[data-photonics-detail="mesh"] { --photonics-detail: url('./photonics-background/mesh-detail-v2.webp'); }
+[data-photonics-detail="ring"] { --photonics-detail: url('./photonics-background/ring-detail-v2.webp'); }
+[data-photonics-detail="grating"] { --photonics-detail: url('./photonics-background/grating-detail-v2.webp'); }
+[data-photonics-detail="mmi"] { --photonics-detail: url('./photonics-background/mmi-detail-v2.webp'); }
+[data-photonics-detail="routing"] { --photonics-detail: url('./photonics-background/routing-detail-v2.webp'); }
+[data-photonics-detail="gap"] { --photonics-detail: url('./photonics-background/gap-detail-v2.webp'); }
+[data-photonics-detail="crossing"] { --photonics-detail: url('./photonics-background/crossing-detail-v2.webp'); }
+[data-photonics-detail="fanout"] { --photonics-detail: url('./photonics-background/fanout-detail-v2.webp'); }
+[data-photonics-detail="measure"] { --photonics-detail: url('./photonics-background/measure-detail-v2.webp'); }
+
+@media (min-width: 801px) and (max-width: 1160px) {
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-size: 1260px 760px;
+  }
+  html[data-liquid-review="mist"] [data-photonics-detail] {
+    block-size: 40px;
+  }
+}
+@media (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-image: var(--photonics-mobile, none);
+    background-position: var(--photonics-mobile-position, right clamp(9px, 4vw, 32px) top 72px);
+    background-size: var(--photonics-mobile-size, min(35vw, 148px) 33px);
+  }
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-position: right top;
+    background-size: 390px 870px;
+  }
+  html[data-liquid-review="mist"] [data-photonics-detail] {
+    inline-size: 142px;
+    block-size: 25px;
+  }
+  html[data-liquid-review="mist"] [data-photonics-band="outer"] > [data-photonics-detail] {
+    block-size: 18px;
+  }
+}
+@media (min-width: 481px) and (max-width: 800px) {
+  html[data-liquid-review="mist"][data-review-page="home"] body {
+    background-position: right -135px top;
+  }
+}
+@media (forced-colors: active) {
+  html[data-liquid-review="mist"][data-review-page] body {
+    background-color: Canvas;
+    background-image: none;
+  }
+  html[data-liquid-review="mist"] [data-photonics-detail] {
+    display: none;
+  }
+}
